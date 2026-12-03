@@ -119,7 +119,9 @@ Gmsh se instala aparte (en Linux: `sudo apt-get install gmsh`).
 ## Cómo citar
 
 ```
-M. A. Uh Zapata y R. A. Itzá Balam. Introducción a la solución de ecuaciones diferenciales usando redes neuronales. [Editorial/Institución], [año].
+M. A. Uh Zapata y R. A. Itzá Balam. 
+Introducción a la solución de ecuaciones diferenciales usando redes neuronales. 
+Investigadores por México, Centro de Investigación en Matemáticas, 2026.
 ```
 
 ## Licencia
