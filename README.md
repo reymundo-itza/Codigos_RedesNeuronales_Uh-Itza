@@ -9,9 +9,22 @@ La idea es simple: ver cómo funcionan realmente las redes neuronales, **sin nad
 
 ---
 
-## Contenido
+## Estructura del repositorio
 
-Los códigos son cuadernos de Jupyter (`.ipynb`), listos para abrirse en Google Colab. El nombre de cada archivo corresponde al número de código del libro: `Codigo2_1_...` es el **Código 2.1**, `Codigo5_3_...` el **Código 5.3**, etc. Al inicio de cada cuaderno se describe el problema que resuelve.
+Los códigos están organizados en una carpeta por capítulo del libro (capítulos 2 a 6). Cada carpeta contiene los cuadernos de Jupyter (`.ipynb`) de los ejemplos de ese capítulo, listos para abrirse en Google Colab.
+
+El nombre de cada archivo corresponde al número de código del libro: `Codigo2_1_...` es el **Código 2.1**, `Codigo5_3_...` el **Código 5.3**, etc. Al inicio de cada cuaderno se describe el problema que resuelve.
+
+```
+Codigos_RedesNeuronales_Uh-Itza/
+├── README.md
+├── LICENSE
+├── cap02/   Codigo2_1 ... Codigo2_3
+├── cap03/   Codigo3_1 ... Codigo3_4
+├── cap04/   Codigo4_1 ... Codigo4_3
+├── cap05/   Codigo5_1 ... Codigo5_8
+└── cap06/   Codigo6_1, Codigo6_2   
+```
 
 | Carpeta | Capítulo | Códigos |
 |---|---|---|
@@ -20,6 +33,10 @@ Los códigos son cuadernos de Jupyter (`.ipynb`), listos para abrirse en Google 
 | [`cap04/`](cap04/) | Redes neuronales informadas por la física para ecuaciones en 1D | 3 |
 | [`cap05/`](cap05/) | Redes neuronales informadas por la física para ecuaciones en 2D | 8 |
 | [`cap06/`](cap06/) | Modelado de la transferencia de calor en tres dimensiones mediante PINNs | 2 |
+
+---
+
+## Contenido por capítulo
 
 ### Capítulo 2 · Introducción a las redes neuronales artificiales
 
@@ -66,19 +83,17 @@ Los códigos son cuadernos de Jupyter (`.ipynb`), listos para abrirse en Google 
 | 6.1 | `Codigo6_1_Ejemplo1.ipynb` | Ejemplo 1: ecuación de Poisson 3D con condiciones de Dirichlet en el cubo $[0,1]^3$; puntos de una malla uniforme. |
 | 6.2 | `Codigo6_2_Ejemplo2.ipynb` | Ejemplo 2: temperatura estacionaria en un almacén (Laplace 3D) con condiciones mixtas: Dirichlet en la puerta y dos ventilas, Neumann homogénea en el resto de las paredes; puntos aleatorios. |
 
-```
-[nombre-del-repositorio]/
-├── README.md
-├── cap02/   Codigo2_1 ... Codigo2_3
-├── cap03/   Codigo3_1 ... Codigo3_4
-├── cap04/   Codigo4_1 ... Codigo4_3
-├── cap05/   Codigo5_1 ... Codigo5_8
-└── cap06/   Codigo6_1, Codigo6_2
-```
-
 ---
 
-## Requisitos
+## Cómo ejecutar los códigos
+
+### En Google Colab (recomendado, sin instalar nada)
+
+Todos los códigos pueden ejecutarse directamente en [Google Colab](https://colab.research.google.com/): abre el cuaderno desde GitHub (*Archivo → Abrir cuaderno → GitHub*) o súbelo a Colab, y ejecuta las celdas. Colab ya incluye NumPy, Matplotlib, SciPy, SymPy, PyTorch y scikit-image. Los códigos 5.5, 5.6 y 5.8 traen al inicio las líneas para instalar Gmsh y pygmsh.
+
+### En tu computadora
+
+Requisitos:
 
 - Python 3.10 o superior
 - NumPy, Matplotlib, SciPy, SymPy
@@ -86,15 +101,13 @@ Los códigos son cuadernos de Jupyter (`.ipynb`), listos para abrirse en Google 
 - pygmsh y Gmsh (códigos 5.5, 5.6 y 5.8)
 - scikit-image (capítulo 6)
 
-Instalación local:
+Instalación:
 
 ```bash
 pip install numpy matplotlib scipy sympy torch pygmsh scikit-image
 ```
 
-Gmsh se instala aparte (en Linux: `sudo apt-get install gmsh`).
-
-**Sin instalar nada:** todos los códigos pueden ejecutarse en [Google Colab](https://colab.research.google.com/). Los códigos 5.5, 5.6 y 5.8 ya incluyen al inicio las líneas para instalar Gmsh y pygmsh en Colab.
+Gmsh se instala aparte (en Linux: `sudo apt-get install gmsh`). Al ejecutar los cuadernos fuera de Colab, omite las líneas que empiezan con `!apt-get` y `!pip`.
 
 > 📌 Las figuras 3D del código 6.2 pueden tardar un poco en dibujarse.
 
@@ -116,6 +129,15 @@ Gmsh se instala aparte (en Linux: `sudo apt-get install gmsh`).
 
 ---
 
+## Autores
+
+| | Correo | ORCID |
+|---|---|---|
+| **Miguel Ángel Uh Zapata** | angeluh@cimat.mx | [0000-0001-8693-0310](https://orcid.org/0000-0001-8693-0310) |
+| **Reymundo Ariel Itzá Balam** | reymundo.itza@cimat.mx | [0000-0002-7908-7262](https://orcid.org/0000-0002-7908-7262) |
+
+Investigadores por México de la Secihti, comisionados al Centro de Investigación en Matemáticas (Cimat), Unidad Mérida. Trabajan juntos desde 2017 en el diseño de métodos numéricos para ecuaciones diferenciales parciales.
+
 ## Cómo citar
 
 ```
@@ -126,16 +148,7 @@ Investigadores por México, Centro de Investigación en Matemáticas, 2026.
 
 ## Licencia
 
-[Por definir, p. ej. MIT para el código.]
-
-## Autores
-
-| | Correo | ORCID |
-|---|---|---|
-| **Miguel Ángel Uh Zapata** | angeluh@cimat.mx | [0000-0001-8693-0310](https://orcid.org/0000-0001-8693-0310) |
-| **Reymundo Ariel Itzá Balam** | reymundo.itza@cimat.mx | [0000-0002-7908-7262](https://orcid.org/0000-0002-7908-7262) |
-
-Investigadores por México de la Secihti, comisionados al Centro de Investigación en Matemáticas (Cimat), Unidad Mérida. Trabajan juntos desde 2017 en el diseño de métodos numéricos para ecuaciones diferenciales parciales.
+Los códigos de este repositorio se distribuyen bajo la [licencia MIT](LICENSE): puedes usarlos, copiarlos, modificarlos y compartirlos libremente, siempre que conserves el aviso de autoría. Si los utilizas en clases, cursos o trabajos académicos, te agradecemos citar el libro.
 
 ## Contacto
 
