@@ -117,7 +117,7 @@ Gmsh se instala aparte (en Linux: `sudo apt-get install gmsh`). Al ejecutar los 
 
 > ⚠️ **Los resultados pueden variar ligeramente respecto a los del libro.**
 >
-> Los pesos y sesgos de las redes se inicializan de forma aleatoria y, de manera intencional, **no se fija una semilla**. Por ello, al ejecutar un mismo código varias veces se obtienen valores un poco diferentes: el error final, el número de épocas o la forma exacta de una curva pueden cambiar.
+> Los pesos y sesgos de las redes se inicializan de forma aleatoria y, de manera intencional, **no se fija una semilla**. Por ello, al ejecutar un mismo código varias veces se obtienen valores un poco diferentes: el error final, perdida total, perdidas parciales o la forma exacta de una curva pueden cambiar.
 >
 > Esto no es un error: es parte de cómo funcionan las redes neuronales. Las tendencias, el comportamiento general y las conclusiones del libro se mantienen. Si deseas reproducir siempre el mismo resultado, puedes fijar una semilla al inicio del código, por ejemplo:
 >
